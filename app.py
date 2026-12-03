@@ -1,11 +1,11 @@
 import streamlit as st
 import pandas as pd
 from pathlib import Path
-from src.resume_parser import extract_resume_text, extract_profile
-from src.jobs import fetch_jobs
-from src.matcher import score_jobs
-from src.tracker import init_db, add_application, get_applications, update_status
-from src.apply_assistant import open_application_page
+from resume_parser import extract_resume_text, extract_profile
+from jobs import fetch_jobs
+from matcher import score_jobs
+from tracker import init_db, add_application, get_applications, update_status
+from apply_assistant import open_application_page
 
 st.set_page_config(page_title="AI Smart Job Finder", page_icon="💼", layout="wide")
 init_db()
